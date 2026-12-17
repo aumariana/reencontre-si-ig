@@ -1,0 +1,382 @@
+<!-- ===== INÍCIO DO BLOCO PARA O ELEMENTOR (widget HTML) ===== -->
+<div id="rs-prof">
+<style>
+#rs-prof{--navy:#163832;--navy2:#1F4A42;--cream:#F2ECDC;--paper:#F7F3E8;--ink:#1E2B28;--sub:#4E5D57;--red:#E0A13A;--red2:#B57A1E;--mostarda:#C45A3A;--pessego:#F2C9A0;
+ color-scheme:light;background:var(--cream);color:var(--ink);font:18px/1.6 'Instrument Sans',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+#rs-prof *{box-sizing:border-box;min-width:0}
+#rs-prof p{margin:0 0 .9em}
+#rs-prof .w{max-width:1080px;margin:0 auto;padding:0 22px}
+#rs-prof .estreita{max-width:680px;margin:0 auto}
+#rs-prof .titulo{font-family:'Patrick Hand SC',cursive;font-weight:400;line-height:1.08;letter-spacing:.01em;margin:0 0 .5em;text-wrap:balance}
+#rs-prof h2.titulo{font-size:clamp(34px,5.4vw,52px)}
+#rs-prof h3.titulo{font-size:clamp(25px,3.2vw,30px);margin-bottom:.35em}
+#rs-prof .mao{font-family:'Patrick Hand',cursive;font-size:1.22em;line-height:1.35}
+#rs-prof u{text-decoration:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6 C 20 3, 40 8, 60 5 S 90 4, 98 6' stroke='%23E0A13A' stroke-width='3.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") bottom/100% .3em no-repeat;padding-bottom:.1em}
+#rs-prof .sec{padding:84px 0;position:relative}
+#rs-prof .escuro{background:var(--navy);color:var(--cream)}
+#rs-prof .escuro .sub-t{color:#cdd9d0}
+#rs-prof .papel{background:var(--paper)}
+#rs-prof .grao{position:relative;isolation:isolate}
+#rs-prof .grao::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;mix-blend-mode:overlay;opacity:.45;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+#rs-prof .ceu{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+#rs-prof .sobre-ceu{position:relative;z-index:1}
+
+/* botão */
+#rs-prof .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--red);color:#1B2E2A;text-decoration:none;font-family:'Patrick Hand SC',cursive;font-size:25px;letter-spacing:.03em;line-height:1.1;padding:17px 34px;min-height:56px;border-radius:999px;box-shadow:0 6px 0 var(--red2),0 14px 28px rgba(0,0,0,.22);transition:transform .15s ease,box-shadow .15s ease;text-align:center}
+#rs-prof .btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--red2),0 18px 30px rgba(0,0,0,.25)}
+#rs-prof .btn:active{transform:translateY(3px);box-shadow:0 3px 0 var(--red2),0 8px 16px rgba(0,0,0,.2)}
+#rs-prof .btn:focus-visible,#rs-prof summary:focus-visible,#rs-prof a:focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
+#rs-prof .nota-btn{font-size:15px;margin-top:14px;opacity:.85}
+#rs-prof .cta{text-align:center;margin-top:38px}
+
+/* hero */
+#rs-prof .hero{background:var(--navy);color:var(--cream);overflow:hidden}
+#rs-prof .hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:58px;padding-bottom:72px}
+#rs-prof .hero .selo{font-family:'Patrick Hand SC',cursive;font-size:19px;letter-spacing:.12em;color:var(--pessego);margin:0 0 14px}
+#rs-prof .hero h1{font-size:clamp(44px,6.6vw,76px);margin:0 0 20px}
+#rs-prof .hero .lead{font-size:19px;color:#e3dacb;max-width:34ch;margin-bottom:30px}
+#rs-prof .quadro{aspect-ratio:4/5;border-radius:10px;overflow:hidden;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.4);transform:rotate(1.5deg)}
+#rs-prof .quadro svg{width:100%;height:100%;display:block}
+#rs-prof .quadro .legenda{position:absolute;left:0;right:0;top:7%;text-align:center;font-family:'Patrick Hand SC',cursive;font-size:clamp(22px,2.6vw,30px);line-height:1.1;padding:0 9%;color:var(--cream);z-index:2}
+
+/* listas e cartões */
+#rs-prof .grade3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+#rs-prof .cartao{background:#fff;border-radius:10px;padding:26px 24px;box-shadow:0 1px 0 rgba(30,43,40,.08),0 12px 26px rgba(30,43,40,.07);position:relative}
+#rs-prof .cartao .n{font-family:'Patrick Hand SC',cursive;font-size:34px;line-height:1;color:var(--red);display:block;margin-bottom:8px}
+#rs-prof .cartao h3{font-family:'Patrick Hand SC',cursive;font-weight:400;font-size:24px;line-height:1.12;margin:0 0 8px}
+#rs-prof .cartao p{font-size:16.5px;color:var(--sub);margin:0}
+#rs-prof .estrelas{list-style:none;padding:0;margin:22px 0;display:grid;gap:12px}
+#rs-prof .estrelas li{padding-left:30px;position:relative}
+#rs-prof .estrelas li::before{content:"✶";position:absolute;left:2px;top:0;color:var(--red);font-size:.95em}
+#rs-prof .dores{list-style:none;padding:0;margin:26px 0;display:grid;gap:10px}
+#rs-prof .dores li{font-family:'Patrick Hand',cursive;font-size:25px;line-height:1.25;background:rgba(244,233,216,.08);border-left:3px solid var(--red);padding:8px 16px;border-radius:0 8px 8px 0}
+#rs-prof .destaque{font-family:'Patrick Hand',cursive;font-size:clamp(24px,3vw,30px);line-height:1.3;margin:30px 0 0}
+#rs-prof .duas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+#rs-prof .nao{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+#rs-prof .nao span{font-family:'Patrick Hand',cursive;font-size:21px;padding:6px 16px;border-radius:999px;border:1.5px dashed rgba(244,233,216,.55);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+#rs-prof .sim{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+#rs-prof .sim span{font-family:'Patrick Hand',cursive;font-size:21px;padding:6px 16px;border-radius:999px;background:var(--cream);color:var(--ink)}
+
+/* passos */
+#rs-prof .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px;counter-reset:p}
+#rs-prof .passo{background:#fff;border-radius:10px;padding:28px 24px 24px;position:relative;box-shadow:0 12px 26px rgba(30,43,40,.07)}
+#rs-prof .passo .bola{width:54px;height:54px;border-radius:50%;background:var(--navy);color:var(--cream);display:grid;place-items:center;font-family:'Patrick Hand SC',cursive;font-size:28px;margin-bottom:14px}
+#rs-prof .passo h3{font-family:'Patrick Hand SC',cursive;font-weight:400;font-size:25px;line-height:1.1;margin:0 0 8px}
+#rs-prof .passo p{font-size:16.5px;color:var(--sub);margin:0}
+
+/* depoimentos */
+#rs-prof .bilhetes{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:38px}
+#rs-prof .bilhete{background:#FFF8EC;color:var(--ink);border-radius:6px;padding:26px 24px 22px;box-shadow:0 14px 28px rgba(0,0,0,.25);font-family:'Patrick Hand',cursive;font-size:20px;line-height:1.4;position:relative}
+#rs-prof .bilhete:nth-child(1){transform:rotate(-1.6deg)}#rs-prof .bilhete:nth-child(2){transform:rotate(1.2deg)}#rs-prof .bilhete:nth-child(3){transform:rotate(-.8deg)}
+#rs-prof .bilhete::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:22px;margin-left:-42px;background:rgba(196,90,58,.55);transform:rotate(-3deg)}
+#rs-prof .bilhete b{display:block;font-family:'Patrick Hand SC',cursive;font-weight:400;color:var(--red);margin-top:12px;font-size:19px}
+
+/* bônus */
+#rs-prof .bonus{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
+#rs-prof .bonus .cartao{padding:30px 28px}
+#rs-prof .etiqueta{display:inline-block;font-family:'Patrick Hand SC',cursive;font-size:17px;letter-spacing:.08em;background:var(--mostarda);color:#fff;padding:3px 12px;border-radius:999px;margin-bottom:12px}
+#rs-prof .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#rs-prof .chips span{font-size:14.5px;background:var(--cream);padding:5px 12px;border-radius:999px}
+
+/* oferta */
+#rs-prof .oferta{max-width:560px;margin:40px auto 0;background:#FFF8EC;color:var(--ink);border-radius:8px;padding:38px 34px 32px;box-shadow:0 26px 50px rgba(0,0,0,.35);transform:rotate(-.8deg);position:relative}
+#rs-prof .oferta::before{content:"";position:absolute;top:-13px;left:50%;width:110px;height:26px;margin-left:-55px;background:rgba(196,90,58,.6);transform:rotate(2deg)}
+#rs-prof .oferta h3{font-family:'Patrick Hand SC',cursive;font-weight:400;font-size:32px;text-align:center;margin:0 0 18px;line-height:1.1}
+#rs-prof .oferta ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:14px}
+#rs-prof .oferta li{padding-left:30px;position:relative;font-size:16.5px;line-height:1.45}
+#rs-prof .oferta li::before{content:"✶";position:absolute;left:2px;top:0;color:var(--red)}
+#rs-prof .oferta li b{font-weight:600;display:block;font-size:17.5px}
+#rs-prof .preco{text-align:center;border-top:2px dashed rgba(30,43,40,.18);padding-top:20px}
+#rs-prof .preco .valor{font-family:'Patrick Hand SC',cursive;font-size:76px;line-height:1;color:var(--red);display:block;margin:2px 0 18px}
+#rs-prof .preco small{display:block;font-size:15px;color:var(--sub)}
+#rs-prof .garantia{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:20px;font-size:15px;color:var(--sub);text-align:left}
+#rs-prof .garantia img{width:62px;height:62px;flex:none}
+
+/* faq */
+#rs-prof .faq{max-width:760px;margin:34px auto 0;display:grid;gap:12px}
+#rs-prof details{background:#fff;border-radius:10px;box-shadow:0 8px 20px rgba(30,43,40,.06)}
+#rs-prof summary{cursor:pointer;list-style:none;padding:20px 56px 20px 22px;font-weight:600;font-size:17.5px;position:relative;min-height:44px}
+#rs-prof summary::-webkit-details-marker{display:none}
+#rs-prof summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-family:'Patrick Hand',cursive;font-size:30px;color:var(--red);transition:transform .2s}
+#rs-prof details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+#rs-prof details p{padding:0 22px 20px;margin:0;color:var(--sub);font-size:16.5px}
+
+/* rodapé */
+#rs-prof .rodape{background:#0E2421;color:#a9a2b5;font-size:13.5px;text-align:center;padding:34px 22px 40px}
+#rs-prof .rodape a{color:#d9d1e2}
+#rs-prof .rodape p{max-width:70ch;margin:0 auto 8px}
+
+@media (max-width:860px){
+ #rs-prof{font-size:17px}
+ #rs-prof .sec{padding:64px 0}
+ #rs-prof .hero .w{grid-template-columns:1fr;gap:34px;padding-top:40px;padding-bottom:56px}
+ #rs-prof .hero .texto{text-align:center}
+ #rs-prof .hero .lead{margin-left:auto;margin-right:auto}
+ #rs-prof .quadro{max-width:340px;margin:0 auto;transform:rotate(1deg)}
+ #rs-prof .grade3,#rs-prof .passos,#rs-prof .bilhetes,#rs-prof .bonus,#rs-prof .duas{grid-template-columns:1fr}
+ #rs-prof .duas{gap:30px}
+ #rs-prof .btn{font-size:23px;width:100%;max-width:420px}
+ #rs-prof .oferta{padding:34px 22px 28px}
+}
+@media (prefers-reduced-motion:reduce){#rs-prof .btn{transition:none}}
+#rs-prof strong{font-weight:600}
+#rs-prof .escuro strong{color:#fff}
+#rs-prof .passos4{grid-template-columns:repeat(2,1fr)}
+#rs-prof .hero h1{font-size:clamp(40px,5.4vw,64px)}
+#rs-prof .cartao h3{font-size:22px}
+@media (max-width:860px){#rs-prof .passos4{grid-template-columns:1fr}}
+#rs-prof .cartao .n{color:#B57A1E}
+#rs-prof .preco .valor{color:var(--navy)}
+#rs-prof .bilhete b{color:#B5502F}
+#rs-prof .hero .selo{color:#F2C38A}
+</style>
+
+<!-- Texto IDÊNTICO ao da página validada (getyra.shop/mapaprofissional, lido em 17/12/2026). Só o visual mudou. -->
+<!-- HERO -->
+<header class="hero grao">
+ <svg class="ceu" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-ceu="160" data-semlua="1"></svg>
+ <div class="w sobre-ceu">
+  <div class="texto">
+   <p class="selo">✶ Mapa Numerológico Profissional Reencontre Si...</p>
+   <h1 class="titulo">O mapa que não fala sobre números — <u>fala sobre você.</u></h1>
+   <p class="lead">Um guia de <strong>reencontro profissional</strong>, feito para quem se sente preso, cansado ou <strong>desconectado do que faz</strong> — e deseja <strong>lembrar</strong> o porquê de estar aqui.</p>
+   <a class="btn" href="https://reencontre-si.pay.yampi.com.br/r/JKR1NNK86C">Solicitar meu mapa personalizado</a>
+  </div>
+  <div class="quadro"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-cena="caminho"></svg><p class="legenda">você vai se <u>reconhecer</u> nele.</p></div>
+ </div>
+</header>
+
+<!-- O QUE VOCÊ VAI VIVER -->
+<section class="sec">
+ <div class="w">
+  <h2 class="titulo" style="text-align:center">O que você vai <u>viver</u> ao receber seu mapa?</h2>
+  <div class="grade3">
+   <div class="cartao"><span class="n">1</span><h3>Enxergar com clareza o que sua alma tenta te mostrar há tempos.</h3><p>Você vai compreender os padrões que se repetem e as situações que te desviam do seu verdadeiro caminho.</p></div>
+   <div class="cartao"><span class="n">2</span><h3>Redescobrir seus talentos naturais e potenciais adormecidos.</h3><p>Mesmo aqueles que você nem imaginava que poderiam se transformar em propósito ou trabalho com sentido.</p></div>
+   <div class="cartao"><span class="n">3</span><h3>Entender por que certos caminhos te drenam... e o que realmente te energiza.</h3><p>Você vai identificar o tipo de ambiente, rotina e expressão profissional que faz a sua essência florescer.</p></div>
+   <div class="cartao"><span class="n">4</span><h3>Transformar crises em chamados.</h3><p>Cada bloqueio ou frustração ganha um novo significado: o de te conduzir de volta pra si mesma.</p></div>
+   <div class="cartao"><span class="n">5</span><h3>Realinhar propósito, profissão e alma.</h3><p>Você vai sentir que existe um lugar em que o que você ama e o que o mundo precisa se encontram — e ele é seu.</p></div>
+   <div class="cartao"><span class="n">6</span><h3>Redescobrir a coragem de seguir o seu chamado, mesmo quando o mundo não entende.</h3><p>Você vai aprender a confiar na sua própria voz e a honrar o caminho que faz sentido pra você... mesmo que seja diferente do que esperam de você.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- DOR -->
+<section class="sec escuro grao">
+ <svg class="ceu" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-chuva="1"></svg>
+ <div class="w estreita sobre-ceu">
+  <h2 class="titulo">Você já sentiu que está se esforçando… <u>mas parece não sair do lugar?</u></h2>
+  <p>Que a vida te empurra, o tempo passa, e mesmo fazendo o possível,<br>você continua com a sensação de estar <strong>fora do seu caminho</strong>?</p>
+  <p class="mao">Às vezes, o que sufoca não é o cansaço —<br>é o vazio de não saber <strong>por que</strong> estamos fazendo o que fazemos.</p>
+  <p>A pressão de “ter sucesso”, as comparações das redes sociais,<br>as escolhas feitas por necessidade…<br>Tudo isso vai apagando aos poucos a voz de quem você é de verdade.</p>
+  <p class="destaque">O <strong>Mapa Numerológico Vocacional da Reencontre Si</strong> nasceu pra esse momento.</p>
+  <ul class="dores">
+   <li>Pra quem se perdeu na busca pela sobrevivência,</li>
+   <li>pra quem nunca teve uma referência de realização no trabalho,</li>
+   <li>pra quem sente que há algo maior chamando — mas não sabe o que é.N</li>
+  </ul>
+ </div>
+</section>
+
+<!-- NÃO É UM MAPA COMUM -->
+<section class="sec papel">
+ <div class="w duas">
+  <div>
+   <h2 class="titulo">O Mapa Numerológico Profissional da Reencontre Si <u>não é um mapa comum.</u></h2>
+   <p>Ele não fala sobre fórmulas ou calculos isolados…<br>Ele fala <strong>sobre você</strong> —<br>e sobre o porquê de você estar exatamente onde está agora.</p>
+   <p>É um espelho simbólico, um guia de autoconhecimento que te ajuda a compreender:</p>
+  </div>
+  <div>
+   <ul class="estrelas">
+    <li><strong>Por que certos caminhos te drenam</strong> e outros te acendem.</li>
+    <li><strong>O que seu espírito veio expressar </strong>através do trabalho e da criatividade.</li>
+    <li><strong>Como transformar frustração e dúvidas em direção e clareza.</strong></li>
+    <li>E o mais importante: <strong>como construir uma vida profissional alinhada com seu autêntico EU.</strong></li>
+   </ul>
+   <p class="destaque" style="font-size:26px">Mais do que entender o seu mapa,<br>você vai se <u>reconhecer</u> nele.</p>
+   <a class="btn" href="https://reencontre-si.pay.yampi.com.br/r/JKR1NNK86C">Solicitar meu mapa personalizado</a>
+  </div>
+ </div>
+</section>
+
+<!-- NUMEROLOGIA VOCACIONAL -->
+<section class="sec grao" style="background:#E8BE74;overflow:hidden">
+ <svg class="ceu" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-montanha="1"></svg>
+ <div class="w estreita sobre-ceu">
+  <h2 class="titulo">Por que escolher a <u>Numerologia Vocacional?</u></h2>
+  <p>A numerologia vocacional não fala sobre destino.<br>Ela fala sobre <strong>padrões</strong>, <strong>potenciais</strong> e <strong>caminhos de expressão</strong> — aquilo que, quando vivido com consciência, se transforma em propósito e realização.</p>
+  <p>Seu mapa numerológico <strong>é como um retrato simbólico</strong> dos padrões que te acompanham desde o nascimento — revelados através dos números que formam sua data de nascimento e seu nome.<br>Esses padrões influenciam a forma como você trabalha, cria, se relaciona e busca sentido na vida profissional.</p>
+  <p>Ao compreender esse desenho interno, você ganha <strong>clareza sobre seus talentos, desafios e necessidades emocionais</strong> — informações que impactam diretamente suas escolhas profissionais e a maneira como você se realiza no mundo.</p>
+  <p>A Numerologia Vocacional une símbolos antigos e uma leitura psicológica contemporânea para te ajudar a enxergar:</p>
+  <ul class="estrelas">
+   <li>quais atividades despertam sua vitalidade e autenticidade;</li>
+   <li>que tipos de ambiente e rotina sustentam seu bem-estar;</li>
+   <li>e como transformar crises e transições profissionais em novos começos.</li>
+  </ul>
+  <p class="destaque">Não é sobre acreditar em números.<br>É sobre reconhecer os padrões que sempre estiveram aí — e aprender a usá-los como bússola para o que realmente faz sentido pra você.</p>
+ </div>
+</section>
+
+<!-- O QUE RECEBE / PRA QUEM É -->
+<section class="sec">
+ <div class="w duas">
+  <div>
+   <h2 class="titulo">O que você <u>recebe?</u></h2>
+   <p>Um material artesanal, sensível e digital — entregue em formato <strong>PDF</strong>, com estética minimalista e intuitiva.</p>
+   <ul class="estrelas">
+    <li><strong>Análise poética e analítica sobre o seu propósito e talentos.</strong><br>Você vai compreender o que o seu mapa revela sobre vocação, dons naturais e o caminho que faz sua energia florescer.</li>
+    <li><strong>Uma sessão de acolhimento, pra você se ver sem culpa nem comparação.</strong><br>Cada leitura é escrita com presença e empatia, pra que você se enxergue com mais amor e clareza.</li>
+    <li><strong>Leituras claras e leves — mesmo que você nunca tenha lido um mapa antes.</strong><br>Linguagem acessível, delicada e profunda — feita pra te tocar, não pra te confundir.</li>
+   </ul>
+  </div>
+  <div>
+   <h2 class="titulo">Para <u>quem é?</u></h2>
+   <ul class="estrelas">
+    <li><strong>Para quem se sente preso </strong>em uma rotina que já não faz sentido.</li>
+    <li><strong>Para quem está cansado de tentar se encaixar em padrões que não refletem quem é.</strong></li>
+    <li><strong>Para quem busca clareza, reconexão e propósito </strong>— sem promessas vazias, sem pressa.</li>
+    <li>Para quem quer encontrar <strong>satisfação e significado no trabalho</strong>, não só sobrevivência.</li>
+   </ul>
+   <p class="destaque" style="font-size:26px">Não é sobre “prever o futuro”.<br>É sobre <strong>voltar pra dentro</strong> e lembrar o que dentro de você pede pra ser ouvido.</p>
+  </div>
+ </div>
+</section>
+
+<!-- CÉTICOS -->
+<section class="sec escuro grao" style="overflow:hidden">
+ <svg class="ceu" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-constelacao="1"></svg>
+ <div class="w estreita sobre-ceu" style="text-align:center">
+  <h2 class="titulo">Por que até os céticos <u>se surpreendem?</u></h2>
+  <p>Porque o mapa não tenta te convencer a acreditar numerologia —<br>ele apenas te convida <strong>a se olhar com profundidade.</strong></p>
+  <p>Mesmo que você não acredite no poder dos números, há algo que te toca.<br>Porque o mapa fala em símbolos universais: <strong>vocação, potência, luz e sombra.</strong></p>
+  <p class="destaque">E quando você lê, algo faz sentido…<br>de um jeito que a razão sozinha não explica.</p>
+  <div class="cta"><a class="btn" href="https://reencontre-si.pay.yampi.com.br/r/JKR1NNK86C">Solicitar meu mapa personalizado</a></div>
+ </div>
+</section>
+
+<!-- COMO É FEITO -->
+<section class="sec papel">
+ <div class="w">
+  <h2 class="titulo" style="text-align:center">Como é feito o Mapa Profissional da <u>Reencontre Si?</u></h2>
+  <div class="passos passos4">
+   <div class="passo"><span class="bola">1</span><h3>Você solicita seu mapa</h3><p>Ao clicar em <strong>“Solicitar meu Mapa”</strong>, você responde a um <strong>formulário profundo e personalizado</strong>, com perguntas que ajudam a compreender seu momento, essência e propósito.<br>Cada resposta se torna parte do seu mapa — por isso, nenhuma leitura é igual à outra.</p></div>
+   <div class="passo"><span class="bola">2</span><h3>O seu mapa é criado manualmente</h3><p>Cada mapa é analisado e escrito por <strong>Céline</strong>, numeróloga da <strong>Reencontre Si</strong>.<br>Ela traduz com sensibilidade e presença as mensagens que o seu mapa revela sobre propósito, dons e caminhos possíveis.<br>✶ Nada é automático. Cada leitura é única — feita à mão, com alma.</p></div>
+   <div class="passo"><span class="bola">3</span><h3>Você recebe seu mapa digital</h3><p>A entrega é feita em formato <strong>PDF</strong>, com uma estética minimalista e intuitiva.<br>É só baixar e ler onde e quando quiser.</p></div>
+   <div class="passo"><span class="bola">4</span><h3>Leitura e integração</h3><p>Dentro do mapa, você encontrará <strong>reflexões, perguntas e afirmações</strong> que te ajudam a integrar o que descobriu sobre si.<br>Porque aqui, você <strong>não apenas lê</strong> — <strong>você se reencontra</strong>.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="sec escuro grao" style="overflow:hidden">
+ <svg class="ceu" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-ceu="90"></svg>
+ <div class="w sobre-ceu">
+  <h2 class="titulo" style="text-align:center">Depoimentos de quem <u>viveu a experiência</u></h2>
+  <div class="bilhetes">
+   <div class="bilhete">“Eu to num momento bem confuso, sem saber o que fazer da minha vida. O mapa da Céline me ajudou a entender o que ta me travando. Foi a primeira vez em muito tempo que senti clareza.”<b>Marina L. - 31 anos</b></div>
+   <div class="bilhete">“Comprei meio sem saber o que esperar, e fiquei impactada com tamanho capricho na entrega. Dá pra ver que foi feito com cuidado. Me identifiquei em várias partes.”<b>Rafaela N. - 28 anos</b></div>
+   <div class="bilhete">“Preciso dar meu depoimento. Eu tava com zero expectativa, de verdade. Eu nem acredito em nada de numerologia. Só que quando eu li eu chorei. Foi um dos textos mais lindos que já li sobre mim. Gratidão.”<b>Julia G. - 37 anos</b></div>
+  </div>
+ </div>
+</section>
+
+<!-- BÔNUS -->
+<section class="sec">
+ <div class="w">
+  <h2 class="titulo" style="text-align:center">✪ Bônus exclusivos <u>personalizados</u> — para transformar insights em ação!</h2>
+  <p class="estreita" style="text-align:center;color:var(--sub)">Para que a sua experiência não seja apenas uma leitura bonita esquecida na gaveta,<br>decidimos te entregar junto com o seu Mapa Numerológico Profissional dois presentes que te ajudarão a colocar o autoconhecimento em clareza, ação e movimento.”</p>
+  <div class="bonus">
+   <div class="cartao"><span class="etiqueta">bônus 1</span><h3>Guia de Journaling “Reencontrar-se por Escrito”</h3><p>Um espaço de reflexão com <strong>perguntas personalizadas</strong>, inspiradas no seu próprio mapa numerológico vocacional.<br>Cada questão foi pensada pra te ajudar a <strong>traduzir o que descobriu em palavras, consciência e ação prática.</strong><br>A escrita é uma forma poderosa de integrar o autoconhecimento — ela organiza emoções, amplia a clareza e abre espaço para o novo.<br>Esse guia é o seu <strong>diário de reencontro</strong>, pra continuar a conversa com a sua alma, uma página de cada vez.</p></div>
+   <div class="cartao"><span class="etiqueta">bônus 2</span><h3>Coleção de Afirmações Vocacionais Positivas</h3><p>Afirmações <strong>criadas de forma personalizada</strong>, baseadas nas potências e desafios do seu mapa.<br>Elas ajudam a <strong>reprogramar crenças, fortalecer sua autoconfiança e alinhar sua energia ao propósito que você carrega.</strong><br>As palavras que você repete se tornam caminho — e essas foram escolhidas pra te lembrar, todos os dias, <strong>da mulher que você é e do que nasceu pra expressar.</strong></p></div>
+  </div>
+ </div>
+</section>
+
+<!-- INVESTIMENTO + OFERTA -->
+<section class="sec escuro grao" id="oferta" style="overflow:hidden">
+ <svg class="ceu" viewBox="0 0 1200 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-ceu="120"></svg>
+ <div class="w sobre-ceu">
+  <h2 class="titulo" style="text-align:center">Um investimento simbólico para uma <u>transformação real</u></h2>
+  <div class="estreita sub-t" style="text-align:center">
+   <p>Uma análise vocacional feita manualmente, com presença e sensibilidade, não é um produto comum — é um trabalho artesanal de alma.</p>
+   <p>Um mapa como esse, feito sob medida, poderia facilmente custar <strong>mais de R$ 500</strong>, ou o valor real de <strong>R$ 197</strong>, pelo tempo, profundidade e cuidado envolvidos em cada leitura.</p>
+   <p>Mas a <strong>Reencontre Si</strong> nasceu com outro propósito.<br>Acreditamos que o autoconhecimento <strong>não deve ser um luxo</strong>, mas um caminho acessível para todos que sentem o chamado de se reencontrar.</p>
+   <p>Por isso, você pode viver essa experiência completa<br>por apenas <strong>R$ 19,90</strong> — valor simbólico,<br>mas com impacto transformador.</p>
+  </div>
+  <div class="oferta">
+   <h3><u>Oferta única</u></h3>
+   <ul>
+    <li><b>O Mapa Numerológico Profissional Personalizado Reencontre Si</b>— leitura completa e única pra você <strong>entender o que veio fazer no mundo e alinhar seu trabalho ao seu propósito.</strong></li>
+    <li><b>Guia de Journaling “Reencontrar-se por Escrito”</b>— Um guia com perguntas estratégicas e personalizadas pra transformar o que você descobriu no mapa em clareza prática e decisões conscientes.</li>
+    <li><b>Coleção de Afirmações Vocacionais Positivas</b>— Afirmações personalizadas baseadas na sua leitura vocacional, criadas pra reprogramar crenças e fortalecer seu foco e autoconfiança.</li>
+   </ul>
+   <div class="preco">
+    <small>de R$197 por apenas</small>
+    <span class="valor">R$19,90</span>
+    <a class="btn" href="https://reencontre-si.pay.yampi.com.br/r/JKR1NNK86C">Comprar agora</a>
+    <div class="garantia"><img src="https://getyra.shop/mapaprofissional/wp-content/uploads/2026/02/Selo-Garantia-7-dias-Black-1024x1024.png" alt="Selo de garantia de 7 dias" onerror="this.remove()"><span><strong>Compra segura com 7 dias de garantia.</strong></span></div>
+   </div>
+  </div>
+  <div class="estreita" style="text-align:center;margin-top:56px">
+   <h3 class="titulo">Porque você deveria <u>agir agora?</u></h3>
+   <p class="sub-t">O preço atual de <strong>R$ 19,90</strong> é promocional e limitado.<br>Como cada leitura é feita à mão, <strong>o preço pode subir a qualquer momento.</strong></p>
+   <p class="destaque">Nada acontece por acaso.<br>Se esse texto te encontrou, talvez seja porque sua alma já está pronta pra se lembrar.</p>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec papel">
+ <div class="w">
+  <h2 class="titulo" style="text-align:center">Perguntas <u>Frequentes</u></h2>
+  <div class="faq">
+   <details><summary>Preciso acreditar em numerologia pra fazer o mapa?</summary><p>Não. O foco do Mapa Vocacional é o autoconhecimento. Ele fala sobre você, não sobre previsões.</p></details>
+   <details><summary>Após a compra o que acontece?</summary><p>Assim que você concluir o pagamento você vai ser direcionada para o <strong>formulário de coleta de dados.</strong> Aí é só preencher com carinho e submeter para nossa numeróloga Céline, que é a responsável pela confecção dos mapas da Reencontre Si.</p></details>
+   <details><summary>Em quanto tempo recebo meu mapa?</summary><p>Por se tratar de um trabalho manual, você vai receber seu mapa no seu email em até 72 horas após o envio das informações completas.</p></details>
+   <details><summary>Quais os dados eu preciso fornecer?</summary><p>Você vai preencher um <strong>formulário intuitivo e confidencial</strong>, com perguntas que ajudam a compreender seu momento e sua essência.<br>Pedimos apenas o <strong>nome completo e data de nascimento</strong> — informações essenciais para construir o seu mapa.<br>Além disso, há algumas <strong>questões reflexivas opcionais</strong>, que tornam sua leitura ainda mais personalizada e profunda.<br>Todas as respostas são tratadas com total sigilo e usadas apenas na criação do seu mapa.</p></details>
+   <details><summary>Como recebo meu mapa?</summary><p>Você receber no seu email e Whatsapp o arquivo em PDF com seu mapa. É só baixar e ler onde e quando quiser.</p></details>
+  </div>
+  <div class="cta"><a class="btn" href="https://reencontre-si.pay.yampi.com.br/r/JKR1NNK86C">Solicitar meu mapa personalizado</a></div>
+ </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sec escuro grao" style="overflow:hidden">
+ <svg class="ceu" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-casa="1"></svg>
+ <div class="w estreita sobre-ceu" style="text-align:center">
+  <h2 class="titulo">Sobre a <u>Reencontre Si</u></h2>
+  <p>A <strong>Reencontre Si</strong> é um espaço de reconexão com o que é verdadeiro.<br>Nasceu do desejo de transformar o autoconhecimento em algo real, acessível e humano —<br>livre de imposições, promessas vazias ou fórmulas espirituais prontas.</p>
+  <p>Aqui, acreditamos que se reencontrar é um <strong>ato de coragem</strong>.<br>Não é sobre se tornar alguém novo,<br>mas sobre lembrar quem você sempre foi — antes das pressões, das vozes externas e das culpas aprendidas.</p>
+  <p>Na Reencontre Si, espiritualidade não é fuga nem ilusão.<br>É presença.<br>É o movimento de voltar pra dentro e encontrar paz no meio da vida real.</p>
+  <p>Criamos conteúdos, práticas e experiências que unem sensibilidade, reflexão e propósito —<br>pra que o retorno a si mesma aconteça com leveza, verdade e amor.</p>
+  <p class="destaque">𖦹 Reencontre Si — um lembrete de quem você sempre foi.</p>
+  <div style="height:150px" aria-hidden="true"></div>
+ </div>
+</section>
+
+<footer class="rodape">
+ <p><a href="https://getyra.shop/mapaprofissional/privacy-policy/">Política de Privacidade</a> | Todos os Direitos Reservados – Reencontre Si ®</p>
+ <p>Disclaimer: Este site de nenhuma maneira é afiliado do Facebook ou qualquer entidades ou empresa do Facebook. Nós não vendemos seu e-mail ou qualquer informação. Não enviamos spam.</p>
+ <p>*IMPORTANT: Earnings and Legal Disclaimers This site is not a part of the Facebook website or Facebook Inc. Additionally, this site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of FACEBOOK, Inc.The opinions expressed here are my own and are not official statements of Facebook or its company.</p>
+</footer>
+
+<script>
+(function(){
+ var raiz=document.getElementById('rs-prof'); if(!raiz) return;
+ var s=11; function r(){return (s=(s*16807)%2147483647)/2147483647}
+ function est(n,w,h){var o='';for(var i=0;i<n;i++)o+='<circle cx="'+(r()*w).toFixed(1)+'" cy="'+(r()*h).toFixed(1)+'" r="'+(r()*1.4+.4).toFixed(2)+'" fill="#F4E9D8" opacity="'+(.35+r()*.6).toFixed(2)+'"/>';return o}
+ var PELE='#B97A55',CAB='#2A1D1A',VERM='#D2402F',CALCA='#2B2230';
+ function pessoa(x,y,sc,costas,casaco){return '<g transform="translate('+x+' '+y+') scale('+sc+')"><rect x="-6" y="-22" width="5" height="22" rx="2" fill="'+CALCA+'"/><rect x="1" y="-22" width="5" height="22" rx="2" fill="'+CALCA+'"/><path d="M-11 -20 L-8 -46 Q0 -50 8 -46 L11 -20Z" fill="'+(casaco||'#C9963B')+'"/><path d="M-8 -48 Q0 -43 8 -48 L8 -44 Q0 -39 -8 -44Z" fill="'+VERM+'"/><rect x="3" y="-45" width="4.5" height="13" rx="1.5" fill="'+VERM+'"/>'+(costas?'<circle cx="0" cy="-56" r="7.5" fill="'+CAB+'"/><circle cx="0" cy="-64" r="3.6" fill="'+CAB+'"/>':'<circle cx="0" cy="-56" r="7" fill="'+PELE+'"/><path d="M-7.6 -56 a7.6 7.6 0 0 1 15.2 0 q-2-4.5-7.6-4.5 q-5.6 0-7.6 4.5z" fill="'+CAB+'"/><circle cx="5" cy="-63" r="3.4" fill="'+CAB+'"/>')+'</g>'}
+ function lua(cx,cy,rr,fundo){return '<circle cx="'+cx+'" cy="'+cy+'" r="'+rr+'" fill="#F4E9D8" opacity=".92"/><circle cx="'+(cx+rr*.45)+'" cy="'+(cy-rr*.3)+'" r="'+(rr*.9)+'" fill="'+fundo+'"/>'}
+ function casa(x,y,k){return '<circle cx="'+(x+40)+'" cy="'+(y+22)+'" r="95" fill="url(#luz'+k+')"/><rect x="'+x+'" y="'+y+'" width="80" height="52" fill="#4A3A48"/><path d="M'+(x-9)+' '+(y+2)+' L'+(x+40)+' '+(y-36)+' L'+(x+89)+' '+(y+2)+'Z" fill="#2E2433"/><rect x="'+(x+11)+'" y="'+(y+12)+'" width="17" height="15" fill="#F6C66B"/><rect x="'+(x+52)+'" y="'+(y+12)+'" width="17" height="15" fill="#F6C66B"/><rect x="'+(x+33)+'" y="'+(y+28)+'" width="13" height="24" fill="#2E2433"/>'}
+ function luzDef(k){return '<radialGradient id="luz'+k+'"><stop offset="0" stop-color="#F6C66B" stop-opacity=".7"/><stop offset="1" stop-color="#F6C66B" stop-opacity="0"/></radialGradient>'}
+ var k=0;
+ raiz.querySelectorAll('svg[data-cena="caminho"]').forEach(function(el){k++;var pr='';[[300,262,22,70],[326,240,20,92],[350,270,24,62],[376,252,26,80]].forEach(function(b){pr+='<rect x="'+b[0]+'" y="'+b[1]+'" width="'+b[2]+'" height="'+b[3]+'" fill="#2E2433"/>';for(var yy=b[1]+8;yy<b[1]+b[3]-6;yy+=11){for(var xx=b[0]+4;xx<b[0]+b[2]-4;xx+=7){if(r()>.45)pr+='<rect x="'+xx+'" y="'+yy+'" width="3.4" height="5" fill="#F6C66B" opacity=".85"/>'}}});el.innerHTML='<defs><linearGradient id="cj'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12302C"/><stop offset=".55" stop-color="#3F6B5E"/><stop offset="1" stop-color="#F0B072"/></linearGradient>'+luzDef(k)+'<radialGradient id="cid'+k+'"><stop offset="0" stop-color="#F6C66B" stop-opacity=".45"/><stop offset="1" stop-color="#F6C66B" stop-opacity="0"/></radialGradient></defs><rect width="400" height="500" fill="url(#cj'+k+')"/>'+est(45,400,150)+'<circle cx="345" cy="300" r="130" fill="url(#cid'+k+')"/><circle cx="318" cy="318" r="44" fill="#F9D38A"/>'+pr+'<path d="M0 330 Q110 300 210 322 T400 312 V500 H0Z" fill="#2A5148"/><path d="M0 372 Q120 350 240 366 T400 356 V500 H0Z" fill="#1A3833"/>'+casa(18,318,k)+'<path d="M138 500 L186 394 L214 394 L262 500Z" fill="#E9DCC6" opacity=".22"/><path d="M186 394 L92 362 L100 356 L200 390Z" fill="#E9DCC6" opacity=".2"/><path d="M214 394 L330 340 L336 346 L200 390Z" fill="#E9DCC6" opacity=".2"/><rect x="198" y="350" width="4" height="44" rx="1" fill="#6B4E3D"/><path d="M200 356 L172 356 L164 362 L172 368 L200 368Z" fill="#C9963B"/><path d="M200 372 L228 372 L236 378 L228 384 L200 384Z" fill="#C9963B"/>'+pessoa(200,486,1.7,true)});
+ raiz.querySelectorAll('svg[data-ceu]').forEach(function(el){k++;var n=+el.dataset.ceu;var vb=el.viewBox.baseVal;el.innerHTML='<defs><linearGradient id="cc'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2724"/><stop offset="1" stop-color="#1D443C"/></linearGradient></defs><rect width="'+vb.width+'" height="'+vb.height+'" fill="url(#cc'+k+')"/>'+est(n,vb.width,vb.height)+(el.dataset.semlua?'':lua(vb.width-150,110,30,'#112A26'))});
+ raiz.querySelectorAll('svg[data-chuva]').forEach(function(el){k++;var o='<defs><linearGradient id="ch'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F4B47"/><stop offset="1" stop-color="#192D2B"/></linearGradient></defs><rect width="1200" height="900" fill="url(#ch'+k+')"/>';for(var i=0;i<260;i++){o+='<path d="M'+(r()*1220-10).toFixed(0)+' '+(r()*900).toFixed(0)+' l-6 18" stroke="#C9C3D9" stroke-width="1.4" opacity=".22"/>'}el.innerHTML=o});
+ raiz.querySelectorAll('svg[data-montanha]').forEach(function(el){el.innerHTML='<defs><linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7E6BC"/><stop offset=".6" stop-color="#E8BE74"/><stop offset="1" stop-color="#C99A5A"/></linearGradient></defs><rect width="1200" height="900" fill="url(#mt)"/><circle cx="960" cy="640" r="90" fill="#FBE5AE" opacity=".9"/><path d="M0 700 L180 590 L330 660 L520 560 L700 650 L900 575 L1200 660 V900 H0Z" fill="#9DAE7E" opacity=".75"/><path d="M0 780 L220 690 L420 760 L640 680 L880 760 L1200 700 V900 H0Z" fill="#6E8B5E" opacity=".8"/><path d="M0 850 Q600 790 1200 860 V900 H0Z" fill="#3E5E48"/><path d="M1000 900 Q975 870 1010 855 Q1040 842 1005 826 L1012 823 Q1055 842 1022 858 Q995 872 1030 900Z" fill="#F4E9D8" opacity=".8"/>'+pessoa(1010,860,.95,true,'#2E4A40')});
+ raiz.querySelectorAll('svg[data-constelacao]').forEach(function(el){k++;var p=[];for(var i=0;i<10;i++){var a=-Math.PI/2+i*Math.PI/5,rr=i%2?34:80;p.push([Math.round(1030+rr*Math.cos(a)),Math.round(170+rr*Math.sin(a))])}el.innerHTML='<defs><linearGradient id="cs'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2522"/><stop offset="1" stop-color="#25483F"/></linearGradient></defs><rect width="1200" height="800" fill="url(#cs'+k+')"/>'+est(180,1200,700)+'<polygon points="'+p.map(function(q){return q.join(',')}).join(' ')+'" fill="none" stroke="#F6C66B" stroke-width="1.6" opacity=".35" stroke-dasharray="4 6"/>'+p.map(function(q){return '<circle cx="'+q[0]+'" cy="'+q[1]+'" r="3.6" fill="#F6C66B" opacity=".6"/>'}).join('')+'<path d="M0 740 Q600 690 1200 735 V800 H0Z" fill="#1E3A2E"/>'});
+ raiz.querySelectorAll('svg[data-casa]').forEach(function(el){k++;el.innerHTML='<defs><linearGradient id="cz'+k+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12302C"/><stop offset="1" stop-color="#2E5A4E"/></linearGradient>'+luzDef(k)+'</defs><rect width="1200" height="800" fill="url(#cz'+k+')"/>'+est(140,1200,600)+'<path d="M0 690 Q330 640 640 676 T1200 652 V800 H0Z" fill="#2A5148"/><path d="M0 740 Q360 712 720 732 T1200 724 V800 H0Z" fill="#1A3833"/>'+casa(780,668,k)+pessoa(600,762,1.5,true)});
+})();
+</script>
+</div>
